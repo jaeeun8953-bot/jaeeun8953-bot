@@ -70,7 +70,7 @@ GPT-5의 처리 시간은 200문장씩 묶어 요청한 총 처리 시간을 전
 
 [서비스 체험](https://mashmellow-teller-am8gp9ddwvdoh4cedxu3w7.streamlit.app/) · [코드](https://github.com/jaeeun8953-bot/mashmellow-teller)
 
-### TPOWI 2.0
+### TPOWI 2.0 | 2022 소프트웨어경진대회 은상
 
 냉장고에 보유한 재료를 등록하고, 그 재료로 만들 수 있는 메뉴를 추천받는 앱입니다.
 
