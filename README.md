@@ -86,4 +86,4 @@ GPT-5의 처리 시간은 200문장씩 묶어 요청한 총 처리 시간을 전
 
 AI 영상 제작, 서비스 실험, 숏폼 콘텐츠 작업 과정을 기록하는 계정입니다. CapCut을 활용한 영상 편집과 Runway 기반 AI 영상 제작 경험을 함께 확인할 수 있습니다.
 
-[Instagram | @sseulmoupneun_program](https://www.instagram.com/sseulmoupneun_program/)
+[Instagram | @idea_ai_creator](https://www.instagram.com/idea_ai_creator/)
