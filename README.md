@@ -52,6 +52,12 @@ GPT-5의 처리 시간은 200문장씩 묶어 요청한 총 처리 시간을 전
 
 ## 서비스 프로젝트
 
+### MIND READER for Work Life | 독심술 AI
+
+상사·동료와의 대화에서 발화 의도를 단정하지 않고, 인물별 관찰 기록과 상황 맥락을 바탕으로 가능한 해석과 다음 대화 방향을 탐색하는 AI 서비스입니다. 인물 등록·관찰 기록, 의도 추론, 문서 분석, 추가 관찰 및 예측 검증으로 이어지는 흐름을 기획하고 Gemini API와 Streamlit을 활용해 구현했습니다.
+
+[서비스 체험](https://mindreader-for-my-work-life-jrdrumjoamhwsdtcorg9yj.streamlit.app/)
+
 ### 망상회로
 
 이전 선택을 반영해 생각을 확장할 방향을 제안하는 AI 웹 서비스입니다. Gemini API와 Streamlit으로 구현·배포하고, API 호출 한도와 응답 오류에 캐싱·예외처리를 적용했습니다.
@@ -75,3 +81,9 @@ GPT-5의 처리 시간은 200문장씩 묶어 요청한 총 처리 시간을 전
 보라카이 해변을 테마로 한 휴식용 웹 앱입니다. 모래성을 만들고 진행 상태를 저장할 수 있습니다.
 
 [서비스 체험](https://sleeping-borakay-qjh9x4eowxcffxwktsyvn9.streamlit.app/) · [코드](https://github.com/jaeeun8953-bot/Sleeping-Beauty)
+
+## 콘텐츠 제작 · Instagram
+
+AI 영상 제작, 서비스 실험, 숏폼 콘텐츠 작업 과정을 기록하는 계정입니다. CapCut을 활용한 영상 편집과 Runway 기반 AI 영상 제작 경험을 함께 확인할 수 있습니다.
+
+[Instagram | @sseulmoupneun_program](https://www.instagram.com/sseulmoupneun_program/)
