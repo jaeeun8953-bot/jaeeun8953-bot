@@ -56,7 +56,7 @@ GPT-5의 처리 시간은 200문장씩 묶어 요청한 총 처리 시간을 전
 
 상사·동료와의 대화에서 발화 의도를 단정하지 않고, 인물별 관찰 기록과 상황 맥락을 바탕으로 가능한 해석과 다음 대화 방향을 탐색하는 AI 서비스입니다. 인물 등록·관찰 기록, 의도 추론, 문서 분석, 추가 관찰 및 예측 검증으로 이어지는 흐름을 기획하고 Gemini API와 Streamlit을 활용해 구현했습니다.
 
-[서비스 체험](https://mindreader-for-my-work-life-jrdrumjoamhwsdtcorg9yj.streamlit.app/)
+[서비스 체험](https://mindreader-for-my-work-life-jrdrumjoamhwsdtcorg9yj.streamlit.app/) · [시연 영상 보기 (Google Drive)](https://drive.google.com/file/d/19XrgxXxqk9TP6LIqjQucjkMqGomN1nt0/view)
 
 ### 망상회로
 
